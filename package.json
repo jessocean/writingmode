@@ -1,0 +1,11 @@
+{
+  "name": "writingmode",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "writingmode": "./index.js"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  }
+}
